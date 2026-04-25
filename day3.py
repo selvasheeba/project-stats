@@ -1,5 +1,6 @@
 name=('ram','sree')
 print(name)
+print(name)
 
 print(type(name))
 
